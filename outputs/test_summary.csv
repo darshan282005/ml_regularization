@@ -1,0 +1,6 @@
+model,test_acc_mean,test_acc_std,test_loss_mean,test_loss_std,gap_mean,epochs_mean
+Baseline,0.5787,0.008,3.1645,0.1145,0.4213,200.0
+Dropout,0.5803,0.0139,0.9874,0.0298,0.4144,200.0
+L2,0.6091,0.0268,0.7275,0.0592,0.2136,200.0
+Early stopping,0.6558,0.0163,0.6259,0.0028,0.0246,12.3333
+Dropout + L2 + ES,0.6558,0.005,0.6223,0.0034,0.0062,17.0
